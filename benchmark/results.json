@@ -1,0 +1,24 @@
+{
+  "seed": 7,
+  "identification_one_step_rmse_c": {
+    "persistence_baseline_cold_snap": 0.7471,
+    "linear_arx_cold_snap": 0.0548
+  },
+  "closed_loop_cold_snap_3_days": {
+    "rule_thermostat": {
+      "tracking_rmse_c": 2.185,
+      "mean_temp_c": 19.94,
+      "heater_energy_units": 170.0,
+      "band_violations_steps": 0,
+      "decision_latency_ms_mean": 0.001
+    },
+    "mpc": {
+      "tracking_rmse_c": 1.422,
+      "mean_temp_c": 21.93,
+      "heater_energy_units": 199.2,
+      "band_violations_steps": 0,
+      "decision_latency_ms_mean": 0.359
+    }
+  },
+  "note": "Synthetic surrogate data; see docs/data-provenance.md. Local simulation only, not field or leaderboard results."
+}
